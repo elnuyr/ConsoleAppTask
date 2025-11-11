@@ -1,0 +1,259 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nesir\\source\\repos\\ConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{635D1A1A-4BA9-4E0D-8247-B2B7CB9A2085}|..\\Modelss\\Modelss.csproj|c:\\users\\nesir\\source\\repos\\modelss\\services\\classroomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635D1A1A-4BA9-4E0D-8247-B2B7CB9A2085}|..\\Modelss\\Modelss.csproj|c:\\users\\nesir\\source\\repos\\modelss\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635D1A1A-4BA9-4E0D-8247-B2B7CB9A2085}|..\\Modelss\\Modelss.csproj|c:\\users\\nesir\\source\\repos\\modelss\\model\\classroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635D1A1A-4BA9-4E0D-8247-B2B7CB9A2085}|..\\Modelss\\Modelss.csproj|c:\\users\\nesir\\source\\repos\\modelss\\model\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635D1A1A-4BA9-4E0D-8247-B2B7CB9A2085}|..\\Modelss\\Modelss.csproj|c:\\users\\nesir\\source\\repos\\modelss\\interfaces\\iclassroomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635D1A1A-4BA9-4E0D-8247-B2B7CB9A2085}|..\\Modelss\\Modelss.csproj|c:\\users\\nesir\\source\\repos\\modelss\\helpers\\classroomtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635D1A1A-4BA9-4E0D-8247-B2B7CB9A2085}|..\\Modelss\\Modelss.csproj|c:\\users\\nesir\\source\\repos\\modelss\\helpers\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635D1A1A-4BA9-4E0D-8247-B2B7CB9A2085}|..\\Modelss\\Modelss.csproj|c:\\users\\nesir\\source\\repos\\modelss\\exceptions\\limitexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635D1A1A-4BA9-4E0D-8247-B2B7CB9A2085}|..\\Modelss\\Modelss.csproj|c:\\users\\nesir\\source\\repos\\modelss\\exceptions\\clasroomnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635D1A1A-4BA9-4E0D-8247-B2B7CB9A2085}|..\\Modelss\\Modelss.csproj|c:\\users\\nesir\\source\\repos\\modelss\\exceptions\\alreadyexistexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635D1A1A-4BA9-4E0D-8247-B2B7CB9A2085}|..\\Modelss\\Modelss.csproj|c:\\users\\nesir\\source\\repos\\modelss\\datas\\classroomss.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBCC1EC3-42B9-4544-9435-EED084792D33}|ConsoleApp.csproj|c:\\users\\nesir\\source\\repos\\consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBCC1EC3-42B9-4544-9435-EED084792D33}|ConsoleApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635D1A1A-4BA9-4E0D-8247-B2B7CB9A2085}|..\\Modelss\\Modelss.csproj|c:\\users\\nesir\\source\\repos\\modelss\\modelss.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBCC1EC3-42B9-4544-9435-EED084792D33}|ConsoleApp.csproj|c:\\users\\nesir\\source\\repos\\consoleapp\\consoleapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CBCC1EC3-42B9-4544-9435-EED084792D33}|ConsoleApp.csproj|solutionrelative:consoleapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{635D1A1A-4BA9-4E0D-8247-B2B7CB9A2085}|..\\Modelss\\Modelss.csproj|c:\\users\\nesir\\source\\repos\\modelss\\exceptions\\studentnotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LimitException.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Modelss\\Exceptions\\LimitException.cs",
+              "RelativeDocumentMoniker": "..\\Modelss\\Exceptions\\LimitException.cs",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\Modelss\\Exceptions\\LimitException.cs",
+              "RelativeToolTip": "..\\Modelss\\Exceptions\\LimitException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:20:10.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Modelss\\Helpers\\Helper.cs",
+              "RelativeDocumentMoniker": "..\\Modelss\\Helpers\\Helper.cs",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\Modelss\\Helpers\\Helper.cs",
+              "RelativeToolTip": "..\\Modelss\\Helpers\\Helper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:00:29.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClassroomType.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Modelss\\Helpers\\ClassroomType.cs",
+              "RelativeDocumentMoniker": "..\\Modelss\\Helpers\\ClassroomType.cs",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\Modelss\\Helpers\\ClassroomType.cs",
+              "RelativeToolTip": "..\\Modelss\\Helpers\\ClassroomType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T10:57:07.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IClassroomService.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Modelss\\Interfaces\\IClassroomService.cs",
+              "RelativeDocumentMoniker": "..\\Modelss\\Interfaces\\IClassroomService.cs",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\Modelss\\Interfaces\\IClassroomService.cs",
+              "RelativeToolTip": "..\\Modelss\\Interfaces\\IClassroomService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T10:29:10.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Modelss\\Model\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "..\\Modelss\\Model\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\Modelss\\Model\\BaseEntity.cs",
+              "RelativeToolTip": "..\\Modelss\\Model\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T10:53:40.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Classroom.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Modelss\\Model\\Classroom.cs",
+              "RelativeDocumentMoniker": "..\\Modelss\\Model\\Classroom.cs",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\Modelss\\Model\\Classroom.cs",
+              "RelativeToolTip": "..\\Modelss\\Model\\Classroom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:16:45.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Modelss\\Model\\Student.cs",
+              "RelativeDocumentMoniker": "..\\Modelss\\Model\\Student.cs",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\Modelss\\Model\\Student.cs",
+              "RelativeToolTip": "..\\Modelss\\Model\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:16:58.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClassroomService.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Modelss\\Services\\ClassroomService.cs",
+              "RelativeDocumentMoniker": "..\\Modelss\\Services\\ClassroomService.cs",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\Modelss\\Services\\ClassroomService.cs",
+              "RelativeToolTip": "..\\Modelss\\Services\\ClassroomService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T10:28:02.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClasroomNotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Modelss\\Exceptions\\ClasroomNotFoundException.cs",
+              "RelativeDocumentMoniker": "..\\Modelss\\Exceptions\\ClasroomNotFoundException.cs",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\Modelss\\Exceptions\\ClasroomNotFoundException.cs",
+              "RelativeToolTip": "..\\Modelss\\Exceptions\\ClasroomNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:25:07.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AlreadyExistException.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Modelss\\Exceptions\\AlreadyExistException.cs",
+              "RelativeDocumentMoniker": "..\\Modelss\\Exceptions\\AlreadyExistException.cs",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\Modelss\\Exceptions\\AlreadyExistException.cs",
+              "RelativeToolTip": "..\\Modelss\\Exceptions\\AlreadyExistException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:18:22.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "classroomss.json",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Modelss\\Datas\\classroomss.json",
+              "RelativeDocumentMoniker": "..\\Modelss\\Datas\\classroomss.json",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\Modelss\\Datas\\classroomss.json",
+              "RelativeToolTip": "..\\Modelss\\Datas\\classroomss.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-11T11:41:35.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\ConsoleApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAFAAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:09:21.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Modelss.csproj",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Modelss\\Modelss.csproj",
+              "RelativeDocumentMoniker": "..\\Modelss\\Modelss.csproj",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\Modelss\\Modelss.csproj",
+              "RelativeToolTip": "..\\Modelss\\Modelss.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-10T19:11:50.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ConsoleApp.csproj",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\ConsoleApp\\ConsoleApp.csproj",
+              "RelativeDocumentMoniker": "ConsoleApp.csproj",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\ConsoleApp\\ConsoleApp.csproj",
+              "RelativeToolTip": "ConsoleApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-11T10:39:45.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "StudentNotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\nesir\\source\\repos\\Modelss\\Exceptions\\StudentNotFoundException.cs",
+              "RelativeDocumentMoniker": "..\\Modelss\\Exceptions\\StudentNotFoundException.cs",
+              "ToolTip": "C:\\Users\\nesir\\source\\repos\\Modelss\\Exceptions\\StudentNotFoundException.cs",
+              "RelativeToolTip": "..\\Modelss\\Exceptions\\StudentNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:23:52.892Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
